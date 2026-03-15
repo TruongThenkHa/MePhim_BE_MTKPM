@@ -1,0 +1,66 @@
+## .NET / ASP.NET Core
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.pidb
+
+# Build results
+bin/
+obj/
+out/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish output
+publish/
+
+# Visual Studio
+.vs/
+*.rsuser
+*.sap
+*.vsp
+*.vspx
+*.psess
+*.vsp
+*.vsd
+*.vsdx
+*.suo
+*.sdf
+*.opensdf
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# Environment / Secrets
+.env
+.env.*
+appsettings.Development.json
+appsettings.*.json
+!appsettings.json
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Temp
+*.tmp
+*.temp
+*.cache

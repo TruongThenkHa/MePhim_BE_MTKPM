@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MePhim_BE_MTKPM", "MePhim_BE_MTKPM\MePhim_BE_MTKPM.csproj", "{A2D1AAB5-1158-4063-8C48-E3827A9E5ADB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2D1AAB5-1158-4063-8C48-E3827A9E5ADB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2D1AAB5-1158-4063-8C48-E3827A9E5ADB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2D1AAB5-1158-4063-8C48-E3827A9E5ADB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2D1AAB5-1158-4063-8C48-E3827A9E5ADB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9E01BEF8-10A5-4F1C-BBAF-BA5CC180E889}
+	EndGlobalSection
+EndGlobal
